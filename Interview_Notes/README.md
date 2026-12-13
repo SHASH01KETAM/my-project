@@ -10,12 +10,12 @@
 
 | Participant ID | Participant Type | Age Group | Interview Date | Duration | Notes |
 |---|---|---|---|---|---|
-| P01 | Customer | 18–44 | 14 Dec 2026 | 25 minutes | [P01.md](P01.md) |
-| P02 | Customer | 18–44 | 14 Dec 2026 | 28 minutes | [P02.md](P02.md) |
-| P03 | Customer | 45+ | 15 Dec 2026 | 25 minutes | [P03.md](P03.md) |
-| P04 | Customer | 45+ | 15 Dec 2026 | 30 minutes | [P04.md](P04.md) |
-| P05 | Front-desk Staff | — | 16 Dec 2026 | 35 minutes | [P05.md](P05.md) |
-| P06 | Front-desk Staff | — | 16 Dec 2026 | 40 minutes | [P06.md](P06.md) |
+| P01 | Customer | 22 | 14 Dec 2026 | 25 minutes | [P01.md](P01.md) |
+| P02 | Customer | 18 | 14 Dec 2026 | 28 minutes | [P02.md](P02.md) |
+| P03 | Customer | 27 | 15 Dec 2026 | 25 minutes | [P03.md](P03.md) |
+| P04 | Customer | 29 | 15 Dec 2026 | 30 minutes | [P04.md](P04.md) |
+| P05 | Front-desk Staff | 35 | 16 Dec 2026 | 35 minutes | [P05.md](P05.md) |
+| P06 | Front-desk Staff | 30 | 16 Dec 2026 | 40 minutes | [P06.md](P06.md) |
 
 ## 2. Documentation Structure
 
