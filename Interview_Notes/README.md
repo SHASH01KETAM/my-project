@@ -12,10 +12,10 @@
 | Participant ID | Participant Type | Age | Interview Date | Duration | Notes |
 |---|---|---:|---|---|---|
 | P01 | Customer | 22 | Proposed: 14 Dec 2026 | Estimated: 25 minutes | [P01 Interview](P01_Customer_Interview.md) |
-| P02 | Customer | 18 | Proposed: 14 Dec 2026 | Estimated: 28 minutes | [P02 Interview](P02_Customer_Interview.md) |
-| P03 | Customer | 27 | Proposed: 15 Dec 2026 | Estimated: 25 minutes | [P03 Interview](P03_Customer_Interview.md) |
-| P04 | Customer | 29 | Proposed: 15 Dec 2026 | Estimated: 30 minutes | [P04 Interview](P04_Customer_Interview.md) |
-| P05 | Front-desk Staff | 35 | Proposed: 16 Dec 2026 | Estimated: 35 minutes | [P05 Interview](P05_Front_Desk_Interview.md) |
+| P02 | Customer | 18 | Proposed: 13 Dec 2026 | Estimated: 28 minutes | [P02 Interview](P02_Customer_Interview.md) |
+| P03 | Customer | 27 | Proposed: 12 Dec 2026 | Estimated: 25 minutes | [P03 Interview](P03_Customer_Interview.md) |
+| P04 | Customer | 29 | Proposed: 14 Dec 2026 | Estimated: 30 minutes | [P04 Interview](P04_Customer_Interview.md) |
+| P05 | Front-desk Staff | 35 | Proposed: 14 Dec 2026 | Estimated: 35 minutes | [P05 Interview](P05_Front_Desk_Interview.md) |
 | P06 | Front-desk Staff | 30 | Proposed: 16 Dec 2026 | Estimated: 40 minutes | [P06 Interview](P06_Front_Desk_Interview.md) |
 
 ## 2. Documentation Structure
