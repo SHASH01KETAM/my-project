@@ -14,14 +14,15 @@
 - **Interviewer:** Research Team
 - **Record Type:** Illustrative customer interview record
 
+
 ## 2. Consent Details
 
-- **Participation Consent:** Yes
-- **Note-taking Consent:** Yes
-- **Anonymous Quote Permission:** Yes
-- **Audio Recording Permission:** No recording.
+- **Participation Consent:** Not obtained – illustrative scenario only.
+- **Note-taking Consent:** Not obtained – illustrative scenario only.
+- **Anonymous Quote Permission:** Not obtained.
+- **Audio Recording Permission:** Not applicable – no actual interview conducted.
 
-**Consent Statement:** This is an illustrative customer scenario prepared to understand possible customer experiences with home blood sample collection. It does not represent a completed interview or actual participant consent.
+**Consent Statement:** This is an illustrative research scenario. It does not represent a completed interview or actual participant consent.
 
 ## 3. Interview Objective
 
