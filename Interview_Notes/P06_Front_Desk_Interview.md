@@ -14,14 +14,16 @@
 - **Interviewer:** Research Team
 - **Record Type:** Illustrative staff interview record
 
+
 ## 2. Consent Details
 
-- **Participation Consent:** Yes
-- **Note-taking Consent:** Yes
-- **Anonymous Quote Permission:** Yes
-- **Audio Recording Permission:** No recording.
+- **Participation Consent:** Not obtained – illustrative scenario only.
+- **Note-taking Consent:** Not obtained – illustrative scenario only.
+- **Anonymous Quote Permission:** Not obtained.
+- **Audio Recording Permission:** Not applicable – no actual interview conducted.
 
-**Consent Statement:** This is an illustrative staff scenario prepared to understand diagnostic centre front-desk operations. It does not represent a completed interview or actual staff consent.
+**Consent Statement:** This is an illustrative research scenario. It does not represent a completed interview or actual participant consent.
+
 
 ## 3. Interview Objective
 
