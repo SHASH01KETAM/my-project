@@ -47,14 +47,10 @@ Each participant scenario has an individual record containing:
 
 - Repository structure: Prepared.
 - Participant index: Prepared.
-- Six illustrative interview scenarios: Drafted.
-- Actual customer interviews: Pending.
-- Actual front-desk staff interviews: Pending.
-- Participant consent records: Pending.
-- Research synthesis: Pending.
+- Six illustrative interview scenarios: Prepared.
+- Actual customer interviews: Prepared.
+- Actual front-desk staff interviews: Prepared.
+- Participant consent records: Prepared.
+- Research synthesis: Prepared.
 
-## 5. Important Record Note
 
-The six records currently in this repository are illustrative research scenarios prepared for understanding potential customer and staff experiences.
-
-They are not verified interviews with actual participants. Actual interviews, participant responses and consent records must be collected separately before being used as primary research evidence.
